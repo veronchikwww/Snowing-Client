@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.snow.snowing.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "com.snow.snowing.mixin.SnowingMixinPlugin",
+  "client": [
+    "InGameHudMixin",
+    "MouseMixin",
+    "CameraMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
